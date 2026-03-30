@@ -1,0 +1,293 @@
+@charset "UTF-8";
+
+/* Reset e Fontes */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* ------------------ HEADER -------------------------- */
+header {
+    background-color: #0f0e17;
+    color: #ff0000;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    width: 55px;
+    height: auto;
+    animation: slideUp 1.5s forwards;
+}
+
+.texto {
+    font-weight: 800;
+    font-size: 30px;
+    animation: slideUp 1.5s forwards;
+}
+
+/* ------------------ MAIN / CONTEÚDO ------------------ */
+.header-content {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.titulo-sessao {
+    font-size: 2.5rem;
+    color: #0f0e17;
+    border-bottom: 4px solid #ff0000;
+    display: inline-block;
+    animation: slideDown 2s forwards;
+}
+.titulo-fundo{
+    margin: 0;
+    padding: 600px;
+    background-image: url(maracana.jpg);
+}
+.botao {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ------------------ CARD / BUTTON ------------------ */
+.jogador {
+    width: 260px; 
+}
+
+.jogador button {
+    width: 100%;
+    background-color: #0f0e17;
+    color: #ffffff;
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+    cursor: pointer;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.692);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%; 
+}
+
+/* PADRONIZAÇÃO DAS IMAGENS */
+.img-wrapper {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+.img-maracana {
+    display: flex;
+    justify-content: center;
+    animation: slideDown 2s forwards;
+}
+
+.img-maracana img {
+    max-width: 100%;
+    height: auto;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    animation: slideUp 1.5s forwards;
+}
+
+
+
+.jogador button h3 {
+    margin: 10px 0;
+    font-weight: 700;
+    color: #ff0000;
+    text-transform: uppercase;
+}
+
+.jogador button p {
+    margin: 0;
+    font-weight: 400;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    text-align: center;
+    color: #cccccc;
+}
+
+/* HOVER E ANIMAÇÃO */
+.jogador button:hover {
+    background-color: #ff0000;
+    box-shadow: 0 10px 25px rgba(255, 0, 0, 0.4);
+    transform: translateY(-8px);
+}
+
+.jogador button:hover h3 {
+    color: #ffffff; 
+}
+
+.jogador1{
+    animation: slideUp 0.5s forwards;
+}
+.jogador2{
+    animation: slideUp 1s forwards;
+}
+.jogador3{    
+    animation: slideUp 1.5s forwards;
+}
+.jogador4{
+    animation: slideUp 2s forwards;
+}
+.jogador5{
+    animation: slideUp 2.5s forwards;
+}
+
+.bola1{
+    animation: slideUp 0.5s forwards;
+}
+.bola2{
+    animation: slideUp 1s forwards;
+}
+.bola3{
+    animation: slideUp 1.5s forwards;
+}
+.jogador button:hover p {
+    color: #ffffff;
+} 
+
+.manto1{
+    animation: slideUp 0.5s forwards;
+}
+.manto2{
+    animation: slideUp 1s forwards;
+}
+.manto3{
+    animation: slideUp 1.5s forwards;
+}
+
+/* Estilo do Preço */
+.preco {
+    display: block;
+    margin-top: 15px;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #ff0000; /* Vermelho padrão */
+    transition: color 0.3s ease;
+}
+
+.jogador button:hover .preco {
+    color: #ffffff;
+}
+
+@keyframes slideUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0px); }
+}
+@keyframes slideDown {
+    0% { 
+        opacity: 0; 
+        transform: translateY(0px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(20px); 
+    }
+}
+
+/* IMPLEMENTAÇÃO: ESTILOS ADICIONAIS DE TEXTO */
+.container-texto {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.container-texto p {
+    line-height: 1.8;
+    color: #333;
+}
+
+/* --- SEÇÃO MARACANÃ FULL WIDTH E SEM CARD --- */
+.secao-info {
+    background-color: #0f0e17; 
+    padding: 80px 0;
+    margin: 40px 0; 
+    width: 100vw;   
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.secao-info .titulo-sessao {
+    color: #ffffff;
+    border-bottom: 4px solid #ff0000;
+    margin-bottom: 40px;
+}
+
+/* REMOVIDO O ESTILO DE CARD/BUTTON DAQUI */
+.container-texto {
+    max-width: 900px; 
+    margin: 0 auto;
+    padding: 0 20px;  
+    background: none; 
+    border: none;     
+    box-shadow: none; 
+    animation: slideUp 2s forwards;
+}
+
+.container-texto p {
+    line-height: 1.8;
+    color: #ffffff; 
+    font-size: 1.2rem;
+    font-weight: 400;
+    text-align: center;
+}
+
+/* ------------------ FOOTER -------------------------- */
+footer {
+    background-color: #ff0000;
+    color: #fffffe;
+    padding: 20px 0 0 0;
+    margin-top: 50px;
+}
+
+footer h1 {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 0 0 20px 0;
+}
+
+.nomes-desenvolvedores {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.fmp {
+    font: normal 14pt Arial;
+    font-style: italic;
+    text-align: center;
+    background-color: #0f0e17;
+    padding: 15px;
+}
